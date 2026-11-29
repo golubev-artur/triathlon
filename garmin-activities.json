@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-11-28T12:39:44",
+  "pulled": "2026-11-29T01:52:02",
   "days": 90,
   "activities": [
     {
@@ -273,40 +273,6 @@
       "elevation": 102,
       "trainingLoad": 103.97291564941406,
       "aerobicTE": 3.299999952316284
-    },
-    {
-      "id": 24181045360,
-      "date": "2026-08-30",
-      "time": "11:26",
-      "kind": "bike",
-      "garminType": "cycling",
-      "race": false,
-      "name": "Балашиха Велосипед",
-      "minutes": 26,
-      "km": 12.26,
-      "avgHR": 148.0,
-      "maxHR": 170.0,
-      "avgPower": null,
-      "elevation": 23,
-      "trainingLoad": 125.57423400878906,
-      "aerobicTE": 3.299999952316284
-    },
-    {
-      "id": 24181044851,
-      "date": "2026-08-30",
-      "time": "10:17",
-      "kind": "bike",
-      "garminType": "cycling",
-      "race": false,
-      "name": "Щёлковский район Велосипед",
-      "minutes": 41,
-      "km": 15.7,
-      "avgHR": 141.0,
-      "maxHR": 175.0,
-      "avgPower": null,
-      "elevation": 40,
-      "trainingLoad": 137.2786102294922,
-      "aerobicTE": 3.5999999046325684
     }
   ]
 }
