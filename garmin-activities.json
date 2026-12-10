@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-09T17:35:55",
+  "pulled": "2026-12-10T09:11:55",
   "days": 90,
   "activities": [
     {
@@ -222,23 +222,6 @@
       "elevation": 0,
       "trainingLoad": 34.85954284667969,
       "aerobicTE": 2.299999952316284
-    },
-    {
-      "id": 24310659395,
-      "date": "2026-09-10",
-      "time": "17:29",
-      "kind": "run",
-      "garminType": "running",
-      "race": false,
-      "name": "Балашиха Бег",
-      "minutes": 44,
-      "km": 8.29,
-      "avgHR": 145.0,
-      "maxHR": 159.0,
-      "avgPower": 355.0,
-      "elevation": 18,
-      "trainingLoad": 147.95118713378906,
-      "aerobicTE": 3.9000000953674316
     }
   ]
 }
