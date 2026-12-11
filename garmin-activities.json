@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-10T19:10:47",
+  "pulled": "2026-12-11T10:46:40",
   "days": 90,
   "activities": [
     {
@@ -205,23 +205,6 @@
       "elevation": 32,
       "trainingLoad": 166.44691467285156,
       "aerobicTE": 4.300000190734863
-    },
-    {
-      "id": 24319739136,
-      "date": "2026-09-11",
-      "time": "12:02",
-      "kind": "bike",
-      "garminType": "indoor_cycling",
-      "race": false,
-      "name": "Вел легкая 155 - 1:25",
-      "minutes": 82,
-      "km": 0.0,
-      "avgHR": 114.0,
-      "maxHR": 134.0,
-      "avgPower": null,
-      "elevation": 0,
-      "trainingLoad": 34.85954284667969,
-      "aerobicTE": 2.299999952316284
     }
   ]
 }
